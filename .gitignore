@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+ENV/
+gfp-env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 数据文件（大文件不提交）
+*.pdb
+*.dcd
+*.xtc
+*.trr
+data/md_trajectories/
+
+# 结果文件
+results/predictions/*.csv
+results/figures/*.png
+results/figures/*.pdf
+
+# 日志文件
+*.log
+
+# 环境变量
+.env
+.env.local
+
+# OS文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
